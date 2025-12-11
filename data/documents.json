@@ -1,0 +1,56 @@
+{
+  "documents": [
+    {
+      "id": "doc1",
+      "fields": {
+        "key1": "1234",
+        "key2": "abc",
+        "key3": "qwer"
+      },
+      "source": "Invoice"
+    },
+    {
+      "id": "doc2",
+      "fields": {
+        "key1": "asdf",
+        "key2": "1234",
+        "key3": "xyz"
+      },
+      "source": "Purchase Order"
+    },
+    {
+      "id": "doc3",
+      "fields": {
+        "reference": "poiu",
+        "amount": "$111",
+        "vendor": "Alice's Apples"
+      },
+      "source": "Payment Receipt"
+    },
+    {
+      "id": "doc4",
+      "fields": {
+        "invoice_num": "xkcd",
+        "total": "$553"
+      },
+      "source": "Invoice"
+    },
+    {
+      "id": "doc5",
+      "fields": {
+        "po_reference": "XKCD-2024",
+        "confirmation": "xkcd"
+      },
+      "source": "Confirmation"
+    },
+    {
+      "id": "doc6",
+      "fields": {
+        "order_id": "9999",
+        "random_field": "unrelated_value"
+      },
+      "source": "Unknown Document"
+    }
+  ]
+}
+

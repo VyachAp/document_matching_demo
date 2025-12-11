@@ -1,0 +1,41 @@
+{
+  "samples": [
+    {
+      "id": "sample_1",
+      "name": "Alice's Apples Order",
+      "description": {
+        "fields": {
+          "invoice_number": "poiu",
+          "payment_amount": "$111",
+          "company_name": "Alice's Apples",
+          "date": "1-11-2023"
+        }
+      }
+    },
+    {
+      "id": "sample_2",
+      "name": "Bob's Banana Order",
+      "description": {
+        "fields": {
+          "invoice_number": "abc",
+          "payment_amount": "$321",
+          "company_name": "Bob's Banana",
+          "date": "1-11-2023"
+        }
+      }
+    },
+    {
+      "id": "sample_3",
+      "name": "Charlie's Cherries Order",
+      "description": {
+        "fields": {
+          "invoice_number": "xkcd",
+          "payment_amount": "$553",
+          "company_name": "Charlie's Cherries",
+          "date": "1-14-2023"
+        }
+      }
+    }
+  ]
+}
+

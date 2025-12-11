@@ -1,0 +1,52 @@
+{
+  "matched_samples": [
+    {
+      "sample_id": "sample_1",
+      "sample_name": "Alice's Apples Order",
+      "document_ids": [
+        "doc3"
+      ],
+      "match_details": {
+        "doc3": [
+          "alice's apples",
+          "$111",
+          "poiu"
+        ]
+      }
+    },
+    {
+      "sample_id": "sample_2",
+      "sample_name": "Bob's Banana Order",
+      "document_ids": [
+        "doc1",
+        "doc2"
+      ],
+      "match_details": {
+        "doc1": [
+          "abc"
+        ]
+      }
+    },
+    {
+      "sample_id": "sample_3",
+      "sample_name": "Charlie's Cherries Order",
+      "document_ids": [
+        "doc4",
+        "doc5"
+      ],
+      "match_details": {
+        "doc4": [
+          "xkcd",
+          "$553"
+        ],
+        "doc5": [
+          "xkcd"
+        ]
+      }
+    }
+  ],
+  "unmatched_documents": [
+    "doc6"
+  ],
+  "timestamp": "2025-12-11T00:14:23.223314"
+}

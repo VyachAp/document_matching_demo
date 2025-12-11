@@ -1,0 +1,52 @@
+{
+  "matched_samples": [
+    {
+      "sample_id": "sample_1",
+      "sample_name": "Sample 1",
+      "document_ids": [
+        "doc3"
+      ],
+      "match_details": {
+        "doc3": [
+          "$111",
+          "poiu",
+          "alice's apples"
+        ]
+      }
+    },
+    {
+      "sample_id": "sample_2",
+      "sample_name": "Sample 2",
+      "document_ids": [
+        "doc1",
+        "doc2"
+      ],
+      "match_details": {
+        "doc1": [
+          "abc"
+        ]
+      }
+    },
+    {
+      "sample_id": "sample_3",
+      "sample_name": "Sample 3",
+      "document_ids": [
+        "doc4",
+        "doc5"
+      ],
+      "match_details": {
+        "doc5": [
+          "xkcd"
+        ],
+        "doc4": [
+          "xkcd",
+          "$553"
+        ]
+      }
+    }
+  ],
+  "unmatched_documents": [
+    "doc6"
+  ],
+  "timestamp": "2025-12-11T00:11:46.906842"
+}

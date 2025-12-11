@@ -1,0 +1,143 @@
+{
+  "version": "1.0",
+  "saved_at": "2025-12-11T00:11:46.907097",
+  "config": {
+    "excluded_fields": [],
+    "excluded_values": [
+      "",
+      "false",
+      "na",
+      "n/a",
+      "true",
+      "none",
+      "null",
+      "unknown",
+      "-"
+    ],
+    "min_value_length": 2,
+    "strong_match_fields": [
+      "po_number",
+      "key1",
+      "key2",
+      "transaction_id",
+      "tracking_number",
+      "invoice_number",
+      "reference_number",
+      "order_number",
+      "key3"
+    ],
+    "weak_match_fields": [
+      "currency",
+      "date",
+      "company_name"
+    ],
+    "min_matching_values": 1,
+    "require_strong_match_for_document_linking": false
+  },
+  "documents": [
+    {
+      "id": "doc1",
+      "fields": {
+        "key1": "1234",
+        "key2": "abc",
+        "key3": "qwer"
+      },
+      "created_at": "2025-12-11T00:11:46.906595",
+      "source": "Invoice"
+    },
+    {
+      "id": "doc2",
+      "fields": {
+        "key1": "asdf",
+        "key2": "1234",
+        "key3": "xyz"
+      },
+      "created_at": "2025-12-11T00:11:46.906599",
+      "source": "Purchase Order"
+    },
+    {
+      "id": "doc3",
+      "fields": {
+        "reference": "poiu",
+        "amount": "$111",
+        "vendor": "Alice's Apples"
+      },
+      "created_at": "2025-12-11T00:11:46.906599",
+      "source": "Payment Receipt"
+    },
+    {
+      "id": "doc4",
+      "fields": {
+        "invoice_num": "xkcd",
+        "total": "$553"
+      },
+      "created_at": "2025-12-11T00:11:46.906600",
+      "source": "Invoice"
+    },
+    {
+      "id": "doc5",
+      "fields": {
+        "po_reference": "XKCD-2024",
+        "confirmation": "xkcd"
+      },
+      "created_at": "2025-12-11T00:11:46.906601",
+      "source": "Confirmation"
+    },
+    {
+      "id": "doc6",
+      "fields": {
+        "order_id": "9999",
+        "random_field": "unrelated_value"
+      },
+      "created_at": "2025-12-11T00:11:46.906601",
+      "source": "Unknown Document"
+    },
+    {
+      "id": "doc7",
+      "fields": {
+        "related_invoice": "poiu",
+        "notes": "Follow-up for Alice's Apples order"
+      },
+      "created_at": "2025-12-11T00:11:46.907055",
+      "source": "Follow-up Note"
+    }
+  ],
+  "samples": [
+    {
+      "id": "sample_1",
+      "name": "Sample 1",
+      "description": {
+        "fields": {
+          "invoice_number": "poiu",
+          "payment_amount": "$111",
+          "company_name": "Alice's Apples",
+          "date": "1-11-2023"
+        }
+      }
+    },
+    {
+      "id": "sample_2",
+      "name": "Sample 2",
+      "description": {
+        "fields": {
+          "invoice_number": "abc",
+          "payment_amount": "$321",
+          "company_name": "Bob's Banana",
+          "date": "1-11-2023"
+        }
+      }
+    },
+    {
+      "id": "sample_3",
+      "name": "Sample 3",
+      "description": {
+        "fields": {
+          "invoice_number": "xkcd",
+          "payment_amount": "$553",
+          "company_name": "Charlie's Cherris",
+          "date": "1-14-2023"
+        }
+      }
+    }
+  ]
+}
